@@ -75,3 +75,7 @@ Pelanggan hemat dan sensitif terhadap harga.
 
 ## 📑 Kesimpulan
 Bahwa metode clustering ini digunakan untuk menyesuaikan strategi pemasaran berdasarkan tipe spending pelanggan.
+
+
+Link Google Collab 📎: 
+- https://colab.research.google.com/drive/1zezE7d0r0J0Ljy6hvOJqpH41OGJalxsL?usp=sharing
