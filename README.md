@@ -35,14 +35,14 @@ Kita akan menggunakan K-means dengan K = 5.
 
 
 Maka didapatkan kesimpulan bahwa : 
-# Makna Tiap Cluster
-**1. Cluster 1 (Merah)**
+# 📌 Makna Tiap Cluster
+**1. Cluster 1 (Merah) 🔴**
 
 Pendapatan sedang, pengeluaran sedang
 
 Pelanggan tipe “average spender” — stabil dalam pengeluaran, tidak terlalu hemat dan tidak boros.
 
-**2. Cluster 2 (Biru)**
+**2. Cluster 2 (Biru) 🔵**
 
 Pendapatan tinggi, pengeluaran tinggi
 
@@ -50,7 +50,7 @@ Segmen pelanggan premium — loyal dan sering berbelanja.
 
 Cocok untuk diberikan program loyalitas atau produk eksklusif.
 
-**3. Cluster 3 (Hijau)**
+**3. Cluster 3 (Hijau) 🟢**
 
 Pendapatan rendah, pengeluaran tinggi
 
@@ -58,7 +58,7 @@ Pelanggan yang impulsif, suka berbelanja meskipun pendapatan terbatas.
 
 Perlu pendekatan promo diskon atau cashback agar tetap loyal.
 
-**4. Cluster 4 (Oranye)**
+**4. Cluster 4 (Oranye) 🟠**
 
 Pendapatan tinggi, pengeluaran rendah
 
@@ -66,12 +66,12 @@ Kelompok hemat — punya daya beli besar tapi jarang berbelanja.
 
 Potensi untuk ditingkatkan melalui strategi promosi personalisasi.
 
-**5. Cluster 5 (Ungu)**
+**5. Cluster 5 (Ungu) 🟣**
 
 Pendapatan rendah, pengeluaran rendah
 
 Pelanggan hemat dan sensitif terhadap harga.
 
 
-## Kesimpulan
+## 📑 Kesimpulan
 Bahwa metode clustering ini digunakan untuk menyesuaikan strategi pemasaran berdasarkan tipe spending pelanggan.
