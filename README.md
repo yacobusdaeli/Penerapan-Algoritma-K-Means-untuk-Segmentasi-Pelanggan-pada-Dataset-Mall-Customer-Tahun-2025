@@ -1,5 +1,8 @@
 # Penerapan Metode Clustering Menggunakan Algoritma K-Means untuk Segmentasi Pelanggan pada Dataset Mall Customer Tahun 2025
 
+
+<img width="1600" height="1146" alt="clustering" src="https://github.com/user-attachments/assets/8be7b71d-a845-4032-a675-f5648f596994" />
+
 1. Data understanding
 Dataset : customers.csv
 Kolom penting :
